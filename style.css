@@ -8,3 +8,21 @@ height: 100%;
 width:100%;
 font-family: Arial, sans-serif;
 }
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+p{
+    color: #00ff00;
+    font-family: monospace;
+    font-size: 3rem;
+    font-weight: bold;
+
+    text-shadow:
+      0 0 5px #00ff00,
+      0 0 10px #00ff00,
+      0 0 20px #00ff00,
+      0 0 40px #00ff00;
+}
